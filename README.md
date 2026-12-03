@@ -35,6 +35,7 @@ A hospital's inpatient pharmacy handles about 36 admissions a day across six war
 - Validation: the generated arrivals reproduce the empirical daily mean and every day-of-week coefficient and shift ratio to within about 0.01.
 
 **3. Simulation model (SIMUL8)**
+![SIMUL8 model](figures/simul8_model.jpg)
 - Two pharmacy units, shared resource pools for each unit, a capability matrix for each staff grade, a Monday-to-Saturday schedule and a 13% rework loop for discharge prescriptions.
 - **Three-layer validation:** face validity, white-box (transaction log) and black-box. In the black-box test, simulated service times were compared with the observed data using t-tests, and **all six activities passed** (p > 0.05).
 - 30 trials × 8 weeks, with a 2-week warm-up.
